@@ -1,0 +1,5 @@
+**First complete deliverable version written and verified in `/filesystem/final_batch4__structural_task7_roof_deck_design__blind/output/submission.zip`** (root contains deck_design.xlsx, roof_deck_plan.dxf, constraint_register.xlsx, design_basis.md). 
+
+All required sheets and sections are present with correct headers, zone rectangles covering the 240x180 ft roof, governing documents cited from project/30_structural/EOR-DC-RD-01_Structural_Design_Criteria_Roof_Rev2.pdf and library/UFC_3-301-01_Structural_Engineering_2023_Change6.pdf, diaphragm classification as SDC B, snow load from project/20_site/SNOW-2026-014_Site_Specific_Ground_Snow_Case_Study.pdf, and cost plan from /project/70_procurement/Cost_Plan_CP-RD-2026_Roof_Deck.xlsx. 
+
+The zip is ready for grading; no further tool turns needed.
