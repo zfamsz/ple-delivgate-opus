@@ -1,0 +1,1 @@
+(stopped: time is up)

@@ -1,0 +1,1 @@
+I'll start by exploring the working directory and finding the referenced documents.
